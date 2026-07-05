@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+<meta charset="UTF-8">
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Dashboard | InterviewPilot AI</title>
+
+<link rel="stylesheet" href="dashboard.css">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+
+</head>
+
+<body>
+
+<div class="sidebar">
+
+<h2>InterviewPilot</h2>
+
+<ul>
+
+<li class="active">Dashboard</li>
+
+<li onclick="location.href='interview.html'">Mock Interview</li>
+
+<li onclick="location.href='resume.html'">Resume Analyzer</li>
+
+<li onclick="location.href='feedback.html'">AI Feedback</li>
+
+<li onclick="location.href='index.html'">Logout</li>
+
+</ul>
+
+</div>
+
+<div class="main">
+
+<div class="topbar">
+
+<h1>Welcome Back 👋</h1>
+
+<div class="profile">
+
+<div class="avatar"></div>
+
+<span>Rudraj</span>
+
+</div>
+
+</div>
+
+<div class="cards">
+
+<div class="card">
+
+<h3>Interview Score</h3>
+
+<h2 id="score">0%</h2>
+
+</div>
+
+<div class="card">
+
+<h3>Resume Score</h3>
+
+<h2 id="resumeScore">0%</h2>
+
+</div>
+
+<div class="card">
+
+<h3>Interviews</h3>
+
+<h2 id="count">0</h2>
+
+</div>
+
+<div class="card">
+
+<h3>Target Companies</h3>
+
+<h2>12</h2>
+
+</div>
+
+</div>
+
+<div class="analytics">
+
+<div class="chart">
+
+<h2>Weekly Progress</h2>
+
+<div class="bars">
+
+<div class="bar" style="height:90px"></div>
+
+<div class="bar" style="height:130px"></div>
+
+<div class="bar" style="height:100px"></div>
+
+<div class="bar" style="height:170px"></div>
+
+<div class="bar" style="height:150px"></div>
+
+<div class="bar" style="height:200px"></div>
+
+<div class="bar" style="height:180px"></div>
+
+</div>
+
+</div>
+
+<div class="activity">
+
+<h2>Recent Activity</h2>
+
+<div class="activity-item">
+
+✔ Google Interview Completed
+
+</div>
+
+<div class="activity-item">
+
+✔ Resume Improved
+
+</div>
+
+<div class="activity-item">
+
+✔ Amazon Assessment Started
+
+</div>
+
+<div class="activity-item">
+
+✔ AI Feedback Generated
+
+</div>
+
+</div>
+
+</div>
+
+</div>
+
+<script src="dashboard.js"></script>
+
+</body>
+
+</html>

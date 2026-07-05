@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+<meta charset="UTF-8">
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Resume Analyzer | InterviewPilot AI</title>
+
+<link rel="stylesheet" href="resume.css">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+
+</head>
+
+<body>
+
+<div class="bg"></div>
+
+<nav>
+
+<div class="logo">
+
+InterviewPilot <span>AI</span>
+
+</div>
+
+<a href="dashboard.html" class="backBtn">
+
+← Dashboard
+
+</a>
+
+</nav>
+
+<section class="container">
+
+<div class="uploadCard">
+
+<h1>AI Resume Analyzer</h1>
+
+<p>
+
+Upload your resume and receive an ATS compatibility report.
+
+</p>
+
+<div class="dropZone" id="dropZone">
+
+📄
+
+<h2>Drop Resume Here</h2>
+
+<p>or click to browse</p>
+
+<input type="file" id="resumeFile" hidden>
+
+</div>
+
+<button id="analyzeBtn">
+
+Analyze Resume
+
+</button>
+
+</div>
+
+<div class="reportCard">
+
+<h2>AI Report</h2>
+
+<div class="scoreCircle">
+
+<span id="atsScore">
+
+0%
+
+</span>
+
+</div>
+
+<div class="analysis">
+
+<div class="row">
+
+<span>ATS Compatibility</span>
+
+<strong id="atsText">
+
+Waiting...
+
+</strong>
+
+</div>
+
+<div class="row">
+
+<span>Technical Skills</span>
+
+<strong id="skillsText">
+
+Waiting...
+
+</strong>
+
+</div>
+
+<div class="row">
+
+<span>Formatting</span>
+
+<strong id="formatText">
+
+Waiting...
+
+</strong>
+
+</div>
+
+<div class="row">
+
+<span>Grammar</span>
+
+<strong id="grammarText">
+
+Waiting...
+
+</strong>
+
+</div>
+
+</div>
+
+<h3>
+
+AI Suggestions
+
+</h3>
+
+<ul id="suggestions">
+
+<li>Waiting for analysis...</li>
+
+</ul>
+
+</div>
+
+</section>
+
+<script src="resume.js"></script>
+
+</body>
+
+</html>
